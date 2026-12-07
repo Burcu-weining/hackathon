@@ -76,7 +76,7 @@ Supabase Auth handles email registration, login, session tokens, and email confi
 
 For the frontend, copy `frontend/.env.example` to `frontend/.env` and set `VITE_API_URL=http://localhost:8000`. Leave the file absent or unset to keep Demo mode. The frontend never receives the service-role key.
 
-## Phase 2 tests
+## Phase 2 test
 
 ```bash
 cd backend
@@ -129,7 +129,6 @@ npm run test
 
 The frontend must receive `VITE_API_URL` at build time for production. The backend must receive Supabase credentials, `GEMINI_API_KEY`, and an exact `FRONTEND_ORIGINS` value from the deployment environment. The service worker caches only the application shell; it deliberately does not cache API responses, private photographs, or authenticated data.
 
-See [DEPLOYMENT.md](DEPLOYMENT.md), [HACKATHON.md](HACKATHON.md), and [PORTFOLIO.md](PORTFOLIO.md) for deployment steps, presentation guidance, and portfolio-safe claims.
 
 ## Phase 4 increment implemented
 
