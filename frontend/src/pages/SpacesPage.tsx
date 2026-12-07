@@ -1,0 +1,6 @@
+import { ChevronRight, FolderPlus, MoreHorizontal } from 'lucide-react'
+import { demoSpaces } from '../data/demoData'
+import { SectionHeading } from '../components/SectionHeading'
+
+export function SpacesPage() { return <div className="page"><header className="topbar"><div><span className="eyebrow eyebrow--sage">YOUR HOME</span><h1 className="topbar__title">My spaces</h1></div><button className="icon-button icon-button--filled" aria-label="Add a space"><FolderPlus size={18} /></button></header><main className="page-content"><section className="spaces-hero"><p>Every corner has a memory. Keep them close, without keeping a list.</p></section><SectionHeading title="All spaces" action="+ Add space" /><div className="space-list">{demoSpaces.map(space => <button className="space-card" key={space.id}><img src={space.image} alt="" /><div className="space-card__content"><span className="eyebrow">{space.type}</span><h2>{space.name}</h2><p>{space.itemCount} objects remembered</p></div><div className="space-card__actions"><MoreHorizontal size={19} /><ChevronRight size={17} /></div></button>)}</div><div className="add-space-card"><div className="add-space-card__icon"><FolderPlus size={19} /></div><div><strong>Make a new space</strong><span>Add a room, shelf, drawer, or bag</span></div><ChevronRight size={17} /></div></main></div> }
+
