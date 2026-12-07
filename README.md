@@ -144,4 +144,4 @@ With both servers running, sign in and search for a confirmed object. Open its r
 
 ## AI Declaration
 The coding part of the project was assisted by Chatgpt in terms of function, correctness and 
-effeciency.
+effeciency. The documented files format are adjusted using Codex. 
