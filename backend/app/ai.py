@@ -1,14 +1,9 @@
 import asyncio
-import base64
-import io
-import json
 import time
 from collections import defaultdict, deque
 from dataclasses import dataclass
 from typing import Protocol
 from uuid import UUID
-
-from PIL import Image
 
 from .config import Settings
 from .errors import AppError
@@ -110,4 +105,3 @@ def cosine_similarity(left: list[float], right: list[float]) -> float:
     left_norm = sum(a * a for a in left) ** 0.5
     right_norm = sum(b * b for b in right) ** 0.5
     return dot / (left_norm * right_norm) if left_norm and right_norm else 0.0
-
